@@ -3,6 +3,8 @@
 
 Extracción del libro desde Kindle Cloud Reader, organizado capítulo por capítulo en archivos Markdown.
 
+📥 **[Descargar Resumen Completo (Markdown)](./resumen/resumen-completo.md)**
+
 ## Estructura
 
 ### Part 1: The Foundation
